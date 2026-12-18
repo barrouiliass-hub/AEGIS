@@ -1,12 +1,10 @@
 # GitHub publication backlog
 
-Proposed repository name **AEGIS**.
-
 > AI-powered wildfire simulation featuring autonomous agents, multi-horizon risk prediction, reinforcement learning, and Monte Carlo planning.
 
 **Topics** · `artificial-intelligence` · `machine-learning` · `reinforcement-learning` · `autonomous-agents` · `wildfire-simulation` · `monte-carlo` · `python` · `panda3d` · `pathfinding` · `simulation` · `data-science`
 
-## Suggested labels
+## Labels
 
 | Name | Color | Use |
 | --- | --- | --- |
@@ -19,7 +17,7 @@ Proposed repository name **AEGIS**.
 | `performance` | `92400e` | CPU, memory and frame latency |
 | `documentation` | `334155` | Readme, guides and project documentation |
 
-## Issue drafts
+## Initial development issues
 
 | Milestone | Title | Labels | Acceptance criteria |
 | --- | --- | --- | --- |
@@ -32,4 +30,4 @@ Proposed repository name **AEGIS**.
 | C | Reduce synchronous planning stalls | performance, evaluation | Record reference and optimized P95/P99 frame time, plan latency and RSS on a fixed native scenario. Show repeatable improvement and verify matched decisions. |
 | C | Improve visualization and classroom usability | visualization, documentation | Verify legible overlay and vehicle information, document the keyboard and mouse workflow, and capture it on two representative window sizes. |
 
-Create these issues and the three milestones after publication approval. Release notes can start from the [v2.0.0 changelog](../CHANGELOG.md).
+Track progress in the [GitHub milestones](https://github.com/barrouiliass-hub/AEGIS/milestones) and [issues](https://github.com/barrouiliass-hub/AEGIS/issues).

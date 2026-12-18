@@ -135,4 +135,4 @@ AEGIS is an educational research prototype with a synthetic wildfire model. The 
 
 Artificial Intelligence & Data Science Engineering Student
 
-[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Third-party acknowledgments](THIRD_PARTY_NOTICES.md)
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE) · [Third-party acknowledgments](THIRD_PARTY_NOTICES.md)

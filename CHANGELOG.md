@@ -2,7 +2,7 @@
 
 ## v2.0.0
 
-First stable public release candidate for AEGIS.
+First stable public release of AEGIS under the MIT license.
 
 - Procedural wildfire simulation with a native Panda3D command center, three autonomous firefighting vehicles, and scenario replay.
 - Traditional dispatch, coordinated fleet allocation, arrival-aware interception, and bounded Monte Carlo planning.
