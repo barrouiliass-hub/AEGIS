@@ -1,0 +1,1 @@
+{"dataset":{"train":4,"calibration":2,"validation":2,"test":2},"rl_decisions":320,"interval":4,"seed":71,"max_ticks":300,"device":"cpu","threads":2}

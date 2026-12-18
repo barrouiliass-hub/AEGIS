@@ -1,0 +1,31 @@
+{
+  "native": true,
+  "renderer": "Intel(R) Iris(R) Xe Graphics",
+  "startup_seconds": 6.980115000013029,
+  "frames": 1500,
+  "elapsed_seconds": 76.90850719923037,
+  "fps": 19.503694124685996,
+  "frame_p95_ms": 175.8216000118409,
+  "frame_p99_ms": 615.640436990361,
+  "planner_p50_ms": 191.58869999228045,
+  "planner_p95_ms": 423.796699993545,
+  "rss_mib": [
+    587.65234375,
+    590.86328125,
+    592.21875,
+    590.22265625,
+    591.89453125,
+    591.2109375,
+    591.9453125,
+    589.734375,
+    594.234375,
+    592.11328125
+  ],
+  "ticks": 75,
+  "trace_decisions": 14,
+  "comparisons": [
+    "traditional",
+    "standard_v3",
+    "hybrid_v4"
+  ]
+}

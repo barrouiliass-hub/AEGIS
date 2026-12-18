@@ -1,0 +1,40 @@
+name: Windows CPU tests
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.lock.txt
+      - name: Install pinned CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.lock.txt
+          python -m pip check
+      - name: Test simulation and controller regressions
+        run: python -m pytest -q
+      - name: Exercise shipped models through the CLI
+        shell: pwsh
+        run: |
+          $modes = 'dqn', 'predictive', 'standard_v3', 'predictive_v3', 'planner_v4', 'clone_v4', 'hybrid_v4'
+          foreach ($mode in $modes) {
+            python main.py --headless --mode $mode --preset multiple --steps 8
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }

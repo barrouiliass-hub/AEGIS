@@ -1,0 +1,42 @@
+{
+  "decisions": 10000,
+  "mean_reward": -30.006988014114334,
+  "episodes": [
+    {
+      "seed": 20000,
+      "reward": -26.01312113190979,
+      "damage": 0.28361344537815125,
+      "water": 208.0,
+      "success": true,
+      "invalid_actions": 23,
+      "ticks": 247
+    },
+    {
+      "seed": 20001,
+      "reward": -15.865777979951744,
+      "damage": 0.19257703081232494,
+      "water": 184.0,
+      "success": true,
+      "invalid_actions": 12,
+      "ticks": 155
+    },
+    {
+      "seed": 20002,
+      "reward": -26.87335895257517,
+      "damage": 0.28711484593837533,
+      "water": 208.0,
+      "success": true,
+      "invalid_actions": 32,
+      "ticks": 245
+    },
+    {
+      "seed": 20003,
+      "reward": -51.275693992020635,
+      "damage": 0.5126050420168067,
+      "water": 96.0,
+      "success": false,
+      "invalid_actions": 26,
+      "ticks": 300
+    }
+  ]
+}

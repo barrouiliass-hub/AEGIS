@@ -1,0 +1,33 @@
+{
+  "quality": "low",
+  "native": true,
+  "frames": 900,
+  "active_sample_ticks": 30,
+  "fps": 48.67105390363396,
+  "p50_frame_ms": 12.062849942594767,
+  "p95_frame_ms": 26.655245001893483,
+  "p99_frame_ms": 296.36613802984357,
+  "startup_seconds": 12.21476140001323,
+  "process_rss_mib": [
+    514.0,
+    517.0546875,
+    513.359375,
+    514.95703125,
+    514.421875
+  ],
+  "prediction_p50_ms": 4.886099952273071,
+  "prepared_policy_p50_ms": 28.92559999600053,
+  "renderer": "Intel(R) Iris(R) Xe Graphics",
+  "checks": [
+    "forecast and masking",
+    "actual PPO probabilities",
+    "historical replay isolation",
+    "projected terrain pick",
+    "ignition callback",
+    "repeated reset",
+    "presentation layout",
+    "paired controller switching",
+    "recorded water effect",
+    "benchmark view"
+  ]
+}

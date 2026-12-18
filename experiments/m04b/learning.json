@@ -1,0 +1,1518 @@
+{
+  "random": [
+    {
+      "terrain_seed": 52100,
+      "preservation": 0.5245098039215687,
+      "water": 904.0,
+      "fallback": 0,
+      "decisions": {
+        "4": 4,
+        "1": 10,
+        "0": 28,
+        "2": 2,
+        "3": 1
+      },
+      "ticks": 268
+    },
+    {
+      "terrain_seed": 52101,
+      "preservation": 0.4950980392156863,
+      "water": 888.0,
+      "fallback": 0,
+      "decisions": {
+        "4": 7,
+        "1": 5,
+        "0": 23,
+        "3": 1
+      },
+      "ticks": 212
+    },
+    {
+      "terrain_seed": 52102,
+      "preservation": 0.8382352941176471,
+      "water": 304.0,
+      "fallback": 0,
+      "decisions": {
+        "3": 2,
+        "1": 3,
+        "0": 12,
+        "4": 7,
+        "2": 1
+      },
+      "ticks": 150
+    },
+    {
+      "terrain_seed": 52103,
+      "preservation": 0.7492997198879552,
+      "water": 416.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 15,
+        "4": 6,
+        "1": 5,
+        "3": 1
+      },
+      "ticks": 159
+    },
+    {
+      "terrain_seed": 52104,
+      "preservation": 0.9852941176470589,
+      "water": 240.0,
+      "fallback": 0,
+      "decisions": {
+        "3": 6,
+        "0": 7,
+        "4": 3,
+        "1": 1
+      },
+      "ticks": 98
+    },
+    {
+      "terrain_seed": 52105,
+      "preservation": 0.8900560224089635,
+      "water": 312.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 12,
+        "1": 6,
+        "4": 9,
+        "2": 2
+      },
+      "ticks": 170
+    },
+    {
+      "terrain_seed": 52106,
+      "preservation": 0.6799719887955182,
+      "water": 448.0,
+      "fallback": 0,
+      "decisions": {
+        "3": 1,
+        "0": 19,
+        "1": 2,
+        "4": 1,
+        "2": 1
+      },
+      "ticks": 143
+    },
+    {
+      "terrain_seed": 52107,
+      "preservation": 0.8746498599439776,
+      "water": 432.0,
+      "fallback": 0,
+      "decisions": {
+        "1": 4,
+        "4": 5,
+        "0": 17
+      },
+      "ticks": 155
+    },
+    {
+      "terrain_seed": 52108,
+      "preservation": 0.9873949579831933,
+      "water": 192.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 16
+      },
+      "ticks": 91
+    },
+    {
+      "terrain_seed": 52109,
+      "preservation": 0.6757703081232493,
+      "water": 680.0,
+      "fallback": 0,
+      "decisions": {
+        "1": 6,
+        "0": 25,
+        "4": 8,
+        "2": 3
+      },
+      "ticks": 247
+    },
+    {
+      "terrain_seed": 52110,
+      "preservation": 0.8004201680672269,
+      "water": 608.0,
+      "fallback": 0,
+      "decisions": {
+        "4": 8,
+        "1": 4,
+        "0": 25
+      },
+      "ticks": 221
+    },
+    {
+      "terrain_seed": 52111,
+      "preservation": 0.7955182072829132,
+      "water": 704.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 41,
+        "4": 4,
+        "1": 4
+      },
+      "ticks": 294
+    }
+  ],
+  "teacher": [
+    {
+      "terrain_seed": 52100,
+      "preservation": 0.6841736694677871,
+      "water": 1104.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 49,
+        "4": 1
+      },
+      "ticks": 300
+    },
+    {
+      "terrain_seed": 52101,
+      "preservation": 0.5147058823529411,
+      "water": 1056.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 34,
+        "4": 2
+      },
+      "ticks": 212
+    },
+    {
+      "terrain_seed": 52102,
+      "preservation": 0.857843137254902,
+      "water": 376.0,
+      "fallback": 0,
+      "decisions": {
+        "1": 1,
+        "0": 23
+      },
+      "ticks": 143
+    },
+    {
+      "terrain_seed": 52103,
+      "preservation": 0.7682072829131652,
+      "water": 568.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 27
+      },
+      "ticks": 159
+    },
+    {
+      "terrain_seed": 52104,
+      "preservation": 0.9908963585434174,
+      "water": 128.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 17
+      },
+      "ticks": 98
+    },
+    {
+      "terrain_seed": 52105,
+      "preservation": 0.8718487394957983,
+      "water": 576.0,
+      "fallback": 0,
+      "decisions": {
+        "1": 1,
+        "0": 33
+      },
+      "ticks": 202
+    },
+    {
+      "terrain_seed": 52106,
+      "preservation": 0.6827731092436975,
+      "water": 512.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 22,
+        "2": 2
+      },
+      "ticks": 141
+    },
+    {
+      "terrain_seed": 52107,
+      "preservation": 0.8865546218487395,
+      "water": 512.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 25,
+        "4": 1
+      },
+      "ticks": 155
+    },
+    {
+      "terrain_seed": 52108,
+      "preservation": 0.9873949579831933,
+      "water": 192.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 15,
+        "1": 1
+      },
+      "ticks": 91
+    },
+    {
+      "terrain_seed": 52109,
+      "preservation": 0.6778711484593838,
+      "water": 768.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 39,
+        "4": 1
+      },
+      "ticks": 235
+    },
+    {
+      "terrain_seed": 52110,
+      "preservation": 0.811624649859944,
+      "water": 784.0,
+      "fallback": 0,
+      "decisions": {
+        "1": 2,
+        "0": 30
+      },
+      "ticks": 189
+    },
+    {
+      "terrain_seed": 52111,
+      "preservation": 0.7976190476190477,
+      "water": 864.0,
+      "fallback": 0,
+      "decisions": {
+        "0": 50
+      },
+      "ticks": 300
+    }
+  ],
+  "71": {
+    "clone": [
+      {
+        "terrain_seed": 52100,
+        "preservation": 0.7352941176470589,
+        "water": 840.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 50
+        },
+        "ticks": 300
+      },
+      {
+        "terrain_seed": 52101,
+        "preservation": 0.5147058823529411,
+        "water": 1088.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 36
+        },
+        "ticks": 212
+      },
+      {
+        "terrain_seed": 52102,
+        "preservation": 0.8417366946778712,
+        "water": 464.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 25
+        },
+        "ticks": 146
+      },
+      {
+        "terrain_seed": 52103,
+        "preservation": 0.7682072829131652,
+        "water": 568.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 27
+        },
+        "ticks": 159
+      },
+      {
+        "terrain_seed": 52104,
+        "preservation": 0.9908963585434174,
+        "water": 128.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 17
+        },
+        "ticks": 98
+      },
+      {
+        "terrain_seed": 52105,
+        "preservation": 0.8991596638655462,
+        "water": 576.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 31
+        },
+        "ticks": 186
+      },
+      {
+        "terrain_seed": 52106,
+        "preservation": 0.6834733893557423,
+        "water": 512.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 24
+        },
+        "ticks": 141
+      },
+      {
+        "terrain_seed": 52107,
+        "preservation": 0.9033613445378151,
+        "water": 560.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 25
+        },
+        "ticks": 147
+      },
+      {
+        "terrain_seed": 52108,
+        "preservation": 0.9873949579831933,
+        "water": 192.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 16
+        },
+        "ticks": 91
+      },
+      {
+        "terrain_seed": 52109,
+        "preservation": 0.6764705882352942,
+        "water": 728.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 39
+        },
+        "ticks": 231
+      },
+      {
+        "terrain_seed": 52110,
+        "preservation": 0.7549019607843137,
+        "water": 1024.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 50
+        },
+        "ticks": 300
+      },
+      {
+        "terrain_seed": 52111,
+        "preservation": 0.7976190476190477,
+        "water": 864.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 50
+        },
+        "ticks": 300
+      }
+    ],
+    "clone_history": [
+      {
+        "epoch": 1,
+        "validation_loss": 0.36911898851394653,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 2,
+        "validation_loss": 0.23912200331687927,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 3,
+        "validation_loss": 0.1731097251176834,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 4,
+        "validation_loss": 0.1556747853755951,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 5,
+        "validation_loss": 0.15203459560871124,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 6,
+        "validation_loss": 0.15160198509693146,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 7,
+        "validation_loss": 0.15217697620391846,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 8,
+        "validation_loss": 0.15195737779140472,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 9,
+        "validation_loss": 0.15290434658527374,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 10,
+        "validation_loss": 0.15300731360912323,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 11,
+        "validation_loss": 0.15446585416793823,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 12,
+        "validation_loss": 0.15401847660541534,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 13,
+        "validation_loss": 0.1527072936296463,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 14,
+        "validation_loss": 0.15301413834095,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 15,
+        "validation_loss": 0.15285934507846832,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 16,
+        "validation_loss": 0.15319862961769104,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 17,
+        "validation_loss": 0.1538582146167755,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 18,
+        "validation_loss": 0.1553453654050827,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 19,
+        "validation_loss": 0.15348510444164276,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 20,
+        "validation_loss": 0.1521826535463333,
+        "agreement": 0.9646302461624146
+      }
+    ],
+    "ppo": [
+      {
+        "file": "seed-71/ppo-512.zip",
+        "step": 512,
+        "validation": [
+          {
+            "terrain_seed": 52100,
+            "preservation": 0.7352941176470589,
+            "water": 840.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52101,
+            "preservation": 0.5147058823529411,
+            "water": 1088.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 36
+            },
+            "ticks": 212
+          },
+          {
+            "terrain_seed": 52102,
+            "preservation": 0.8417366946778712,
+            "water": 464.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 146
+          },
+          {
+            "terrain_seed": 52103,
+            "preservation": 0.7682072829131652,
+            "water": 568.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 27
+            },
+            "ticks": 159
+          },
+          {
+            "terrain_seed": 52104,
+            "preservation": 0.9908963585434174,
+            "water": 128.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 17
+            },
+            "ticks": 98
+          },
+          {
+            "terrain_seed": 52105,
+            "preservation": 0.8991596638655462,
+            "water": 576.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 31
+            },
+            "ticks": 186
+          },
+          {
+            "terrain_seed": 52106,
+            "preservation": 0.6834733893557423,
+            "water": 512.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 24
+            },
+            "ticks": 141
+          },
+          {
+            "terrain_seed": 52107,
+            "preservation": 0.9033613445378151,
+            "water": 560.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 147
+          },
+          {
+            "terrain_seed": 52108,
+            "preservation": 0.9873949579831933,
+            "water": 192.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 16
+            },
+            "ticks": 91
+          },
+          {
+            "terrain_seed": 52109,
+            "preservation": 0.6764705882352942,
+            "water": 728.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 39
+            },
+            "ticks": 231
+          },
+          {
+            "terrain_seed": 52110,
+            "preservation": 0.7549019607843137,
+            "water": 1024.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52111,
+            "preservation": 0.7976190476190477,
+            "water": 864.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          }
+        ],
+        "score": 0.7961017740429505
+      },
+      {
+        "file": "seed-71/ppo-1024.zip",
+        "step": 1024,
+        "validation": [
+          {
+            "terrain_seed": 52100,
+            "preservation": 0.7352941176470589,
+            "water": 840.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52101,
+            "preservation": 0.5147058823529411,
+            "water": 1088.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 36
+            },
+            "ticks": 212
+          },
+          {
+            "terrain_seed": 52102,
+            "preservation": 0.8417366946778712,
+            "water": 464.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 146
+          },
+          {
+            "terrain_seed": 52103,
+            "preservation": 0.7682072829131652,
+            "water": 568.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 27
+            },
+            "ticks": 159
+          },
+          {
+            "terrain_seed": 52104,
+            "preservation": 0.9908963585434174,
+            "water": 128.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 17
+            },
+            "ticks": 98
+          },
+          {
+            "terrain_seed": 52105,
+            "preservation": 0.8991596638655462,
+            "water": 576.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 31
+            },
+            "ticks": 186
+          },
+          {
+            "terrain_seed": 52106,
+            "preservation": 0.6834733893557423,
+            "water": 512.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 24
+            },
+            "ticks": 141
+          },
+          {
+            "terrain_seed": 52107,
+            "preservation": 0.9033613445378151,
+            "water": 560.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 147
+          },
+          {
+            "terrain_seed": 52108,
+            "preservation": 0.9873949579831933,
+            "water": 192.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 16
+            },
+            "ticks": 91
+          },
+          {
+            "terrain_seed": 52109,
+            "preservation": 0.6764705882352942,
+            "water": 728.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 39
+            },
+            "ticks": 231
+          },
+          {
+            "terrain_seed": 52110,
+            "preservation": 0.7549019607843137,
+            "water": 1024.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52111,
+            "preservation": 0.7976190476190477,
+            "water": 864.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          }
+        ],
+        "score": 0.7961017740429505
+      },
+      {
+        "file": "seed-71/ppo-1536.zip",
+        "step": 1536,
+        "validation": [
+          {
+            "terrain_seed": 52100,
+            "preservation": 0.7352941176470589,
+            "water": 840.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52101,
+            "preservation": 0.5147058823529411,
+            "water": 1088.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 36
+            },
+            "ticks": 212
+          },
+          {
+            "terrain_seed": 52102,
+            "preservation": 0.8417366946778712,
+            "water": 464.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 146
+          },
+          {
+            "terrain_seed": 52103,
+            "preservation": 0.7682072829131652,
+            "water": 568.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 27
+            },
+            "ticks": 159
+          },
+          {
+            "terrain_seed": 52104,
+            "preservation": 0.9908963585434174,
+            "water": 128.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 17
+            },
+            "ticks": 98
+          },
+          {
+            "terrain_seed": 52105,
+            "preservation": 0.8991596638655462,
+            "water": 576.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 31
+            },
+            "ticks": 186
+          },
+          {
+            "terrain_seed": 52106,
+            "preservation": 0.6834733893557423,
+            "water": 512.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 24
+            },
+            "ticks": 141
+          },
+          {
+            "terrain_seed": 52107,
+            "preservation": 0.9033613445378151,
+            "water": 560.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 147
+          },
+          {
+            "terrain_seed": 52108,
+            "preservation": 0.9873949579831933,
+            "water": 192.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 16
+            },
+            "ticks": 91
+          },
+          {
+            "terrain_seed": 52109,
+            "preservation": 0.6764705882352942,
+            "water": 728.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 39
+            },
+            "ticks": 231
+          },
+          {
+            "terrain_seed": 52110,
+            "preservation": 0.7549019607843137,
+            "water": 1024.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52111,
+            "preservation": 0.7976190476190477,
+            "water": 864.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          }
+        ],
+        "score": 0.7961017740429505
+      }
+    ],
+    "changed": true,
+    "decisions": 1536,
+    "ticks": 9115,
+    "seconds": 49.94051009998657,
+    "rss_mib": 388.19921875,
+    "stopped": null
+  },
+  "137": {
+    "clone": [
+      {
+        "terrain_seed": 52100,
+        "preservation": 0.7352941176470589,
+        "water": 840.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 50
+        },
+        "ticks": 300
+      },
+      {
+        "terrain_seed": 52101,
+        "preservation": 0.5147058823529411,
+        "water": 1088.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 36
+        },
+        "ticks": 212
+      },
+      {
+        "terrain_seed": 52102,
+        "preservation": 0.8417366946778712,
+        "water": 464.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 25
+        },
+        "ticks": 146
+      },
+      {
+        "terrain_seed": 52103,
+        "preservation": 0.7682072829131652,
+        "water": 568.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 27
+        },
+        "ticks": 159
+      },
+      {
+        "terrain_seed": 52104,
+        "preservation": 0.9908963585434174,
+        "water": 128.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 17
+        },
+        "ticks": 98
+      },
+      {
+        "terrain_seed": 52105,
+        "preservation": 0.8991596638655462,
+        "water": 576.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 31
+        },
+        "ticks": 186
+      },
+      {
+        "terrain_seed": 52106,
+        "preservation": 0.6834733893557423,
+        "water": 512.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 24
+        },
+        "ticks": 141
+      },
+      {
+        "terrain_seed": 52107,
+        "preservation": 0.9033613445378151,
+        "water": 560.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 25
+        },
+        "ticks": 147
+      },
+      {
+        "terrain_seed": 52108,
+        "preservation": 0.9873949579831933,
+        "water": 192.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 16
+        },
+        "ticks": 91
+      },
+      {
+        "terrain_seed": 52109,
+        "preservation": 0.6764705882352942,
+        "water": 728.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 39
+        },
+        "ticks": 231
+      },
+      {
+        "terrain_seed": 52110,
+        "preservation": 0.7549019607843137,
+        "water": 1024.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 50
+        },
+        "ticks": 300
+      },
+      {
+        "terrain_seed": 52111,
+        "preservation": 0.7976190476190477,
+        "water": 864.0,
+        "fallback": 0,
+        "decisions": {
+          "0": 50
+        },
+        "ticks": 300
+      }
+    ],
+    "clone_history": [
+      {
+        "epoch": 1,
+        "validation_loss": 0.3866496682167053,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 2,
+        "validation_loss": 0.26336953043937683,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 3,
+        "validation_loss": 0.18169935047626495,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 4,
+        "validation_loss": 0.15604858100414276,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 5,
+        "validation_loss": 0.15116393566131592,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 6,
+        "validation_loss": 0.1510220468044281,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 7,
+        "validation_loss": 0.15163104236125946,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 8,
+        "validation_loss": 0.152208149433136,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 9,
+        "validation_loss": 0.15322135388851166,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 10,
+        "validation_loss": 0.15351754426956177,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 11,
+        "validation_loss": 0.15290862321853638,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 12,
+        "validation_loss": 0.15301688015460968,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 13,
+        "validation_loss": 0.15301616489887238,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 14,
+        "validation_loss": 0.15116150677204132,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 15,
+        "validation_loss": 0.15152159333229065,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 16,
+        "validation_loss": 0.15219178795814514,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 17,
+        "validation_loss": 0.15157835185527802,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 18,
+        "validation_loss": 0.15161903202533722,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 19,
+        "validation_loss": 0.1517357975244522,
+        "agreement": 0.9646302461624146
+      },
+      {
+        "epoch": 20,
+        "validation_loss": 0.1510123312473297,
+        "agreement": 0.9646302461624146
+      }
+    ],
+    "ppo": [
+      {
+        "file": "seed-137/ppo-512.zip",
+        "step": 512,
+        "validation": [
+          {
+            "terrain_seed": 52100,
+            "preservation": 0.7352941176470589,
+            "water": 840.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52101,
+            "preservation": 0.5147058823529411,
+            "water": 1088.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 36
+            },
+            "ticks": 212
+          },
+          {
+            "terrain_seed": 52102,
+            "preservation": 0.8417366946778712,
+            "water": 464.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 146
+          },
+          {
+            "terrain_seed": 52103,
+            "preservation": 0.7682072829131652,
+            "water": 568.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 27
+            },
+            "ticks": 159
+          },
+          {
+            "terrain_seed": 52104,
+            "preservation": 0.9908963585434174,
+            "water": 128.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 17
+            },
+            "ticks": 98
+          },
+          {
+            "terrain_seed": 52105,
+            "preservation": 0.8991596638655462,
+            "water": 576.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 31
+            },
+            "ticks": 186
+          },
+          {
+            "terrain_seed": 52106,
+            "preservation": 0.6834733893557423,
+            "water": 512.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 24
+            },
+            "ticks": 141
+          },
+          {
+            "terrain_seed": 52107,
+            "preservation": 0.9033613445378151,
+            "water": 560.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 147
+          },
+          {
+            "terrain_seed": 52108,
+            "preservation": 0.9873949579831933,
+            "water": 192.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 16
+            },
+            "ticks": 91
+          },
+          {
+            "terrain_seed": 52109,
+            "preservation": 0.6764705882352942,
+            "water": 728.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 39
+            },
+            "ticks": 231
+          },
+          {
+            "terrain_seed": 52110,
+            "preservation": 0.7549019607843137,
+            "water": 1024.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52111,
+            "preservation": 0.7976190476190477,
+            "water": 864.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          }
+        ],
+        "score": 0.7961017740429505
+      },
+      {
+        "file": "seed-137/ppo-1024.zip",
+        "step": 1024,
+        "validation": [
+          {
+            "terrain_seed": 52100,
+            "preservation": 0.7352941176470589,
+            "water": 840.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52101,
+            "preservation": 0.5147058823529411,
+            "water": 1088.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 36
+            },
+            "ticks": 212
+          },
+          {
+            "terrain_seed": 52102,
+            "preservation": 0.8417366946778712,
+            "water": 464.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 146
+          },
+          {
+            "terrain_seed": 52103,
+            "preservation": 0.7682072829131652,
+            "water": 568.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 27
+            },
+            "ticks": 159
+          },
+          {
+            "terrain_seed": 52104,
+            "preservation": 0.9908963585434174,
+            "water": 128.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 17
+            },
+            "ticks": 98
+          },
+          {
+            "terrain_seed": 52105,
+            "preservation": 0.8991596638655462,
+            "water": 576.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 31
+            },
+            "ticks": 186
+          },
+          {
+            "terrain_seed": 52106,
+            "preservation": 0.6834733893557423,
+            "water": 512.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 24
+            },
+            "ticks": 141
+          },
+          {
+            "terrain_seed": 52107,
+            "preservation": 0.9033613445378151,
+            "water": 560.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 147
+          },
+          {
+            "terrain_seed": 52108,
+            "preservation": 0.9873949579831933,
+            "water": 192.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 16
+            },
+            "ticks": 91
+          },
+          {
+            "terrain_seed": 52109,
+            "preservation": 0.6764705882352942,
+            "water": 728.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 39
+            },
+            "ticks": 231
+          },
+          {
+            "terrain_seed": 52110,
+            "preservation": 0.7549019607843137,
+            "water": 1024.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52111,
+            "preservation": 0.7976190476190477,
+            "water": 864.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          }
+        ],
+        "score": 0.7961017740429505
+      },
+      {
+        "file": "seed-137/ppo-1536.zip",
+        "step": 1536,
+        "validation": [
+          {
+            "terrain_seed": 52100,
+            "preservation": 0.7352941176470589,
+            "water": 840.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52101,
+            "preservation": 0.5147058823529411,
+            "water": 1088.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 36
+            },
+            "ticks": 212
+          },
+          {
+            "terrain_seed": 52102,
+            "preservation": 0.8417366946778712,
+            "water": 464.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 146
+          },
+          {
+            "terrain_seed": 52103,
+            "preservation": 0.7682072829131652,
+            "water": 568.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 27
+            },
+            "ticks": 159
+          },
+          {
+            "terrain_seed": 52104,
+            "preservation": 0.9908963585434174,
+            "water": 128.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 17
+            },
+            "ticks": 98
+          },
+          {
+            "terrain_seed": 52105,
+            "preservation": 0.8991596638655462,
+            "water": 576.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 31
+            },
+            "ticks": 186
+          },
+          {
+            "terrain_seed": 52106,
+            "preservation": 0.6834733893557423,
+            "water": 512.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 24
+            },
+            "ticks": 141
+          },
+          {
+            "terrain_seed": 52107,
+            "preservation": 0.9033613445378151,
+            "water": 560.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 25
+            },
+            "ticks": 147
+          },
+          {
+            "terrain_seed": 52108,
+            "preservation": 0.9873949579831933,
+            "water": 192.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 16
+            },
+            "ticks": 91
+          },
+          {
+            "terrain_seed": 52109,
+            "preservation": 0.6764705882352942,
+            "water": 728.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 39
+            },
+            "ticks": 231
+          },
+          {
+            "terrain_seed": 52110,
+            "preservation": 0.7549019607843137,
+            "water": 1024.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          },
+          {
+            "terrain_seed": 52111,
+            "preservation": 0.7976190476190477,
+            "water": 864.0,
+            "fallback": 0,
+            "decisions": {
+              "0": 50
+            },
+            "ticks": 300
+          }
+        ],
+        "score": 0.7961017740429505
+      }
+    ],
+    "changed": true,
+    "decisions": 1536,
+    "ticks": 9120,
+    "seconds": 48.496526200004155,
+    "rss_mib": 389.67578125,
+    "stopped": null
+  }
+}

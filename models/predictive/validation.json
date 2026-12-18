@@ -1,0 +1,254 @@
+[
+  {
+    "decisions": 2000,
+    "mean_reward": -35.16479597993739,
+    "episodes": [
+      {
+        "seed": 20000,
+        "reward": -38.56677856650475,
+        "damage": 0.39845938375350143,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 33,
+        "ticks": 247
+      },
+      {
+        "seed": 20001,
+        "reward": -23.974702826423535,
+        "damage": 0.2668067226890756,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 20,
+        "ticks": 167
+      },
+      {
+        "seed": 20002,
+        "reward": -26.46835127165123,
+        "damage": 0.28781512605042014,
+        "water": 80.0,
+        "success": true,
+        "invalid_actions": 9,
+        "ticks": 234
+      },
+      {
+        "seed": 20003,
+        "reward": -51.64935125517004,
+        "damage": 0.5175070028011205,
+        "water": 96.0,
+        "success": false,
+        "invalid_actions": 18,
+        "ticks": 300
+      }
+    ]
+  },
+  {
+    "decisions": 4000,
+    "mean_reward": -35.37272489989893,
+    "episodes": [
+      {
+        "seed": 20000,
+        "reward": -38.52973850029271,
+        "damage": 0.39845938375350143,
+        "water": 96.0,
+        "success": true,
+        "invalid_actions": 30,
+        "ticks": 247
+      },
+      {
+        "seed": 20001,
+        "reward": -24.19730282642354,
+        "damage": 0.2668067226890756,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 31,
+        "ticks": 167
+      },
+      {
+        "seed": 20002,
+        "reward": -27.174504870981604,
+        "damage": 0.28851540616246496,
+        "water": 64.0,
+        "success": true,
+        "invalid_actions": 40,
+        "ticks": 245
+      },
+      {
+        "seed": 20003,
+        "reward": -51.58935340189787,
+        "damage": 0.5133053221288515,
+        "water": 64.0,
+        "success": false,
+        "invalid_actions": 39,
+        "ticks": 300
+      }
+    ]
+  },
+  {
+    "decisions": 6000,
+    "mean_reward": -35.771906677451256,
+    "episodes": [
+      {
+        "seed": 20000,
+        "reward": -39.025478566504745,
+        "damage": 0.39845938375350143,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 56,
+        "ticks": 247
+      },
+      {
+        "seed": 20001,
+        "reward": -24.273702826423534,
+        "damage": 0.2668067226890756,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 35,
+        "ticks": 167
+      },
+      {
+        "seed": 20002,
+        "reward": -27.591801554361975,
+        "damage": 0.28851540616246496,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 62,
+        "ticks": 245
+      },
+      {
+        "seed": 20003,
+        "reward": -52.19664376251476,
+        "damage": 0.5175070028011205,
+        "water": 32.0,
+        "success": false,
+        "invalid_actions": 45,
+        "ticks": 300
+      }
+    ]
+  },
+  {
+    "decisions": 8000,
+    "mean_reward": -35.58225614249606,
+    "episodes": [
+      {
+        "seed": 20000,
+        "reward": -38.71803644575017,
+        "damage": 0.39845938375350143,
+        "water": 32.0,
+        "success": true,
+        "invalid_actions": 40,
+        "ticks": 247
+      },
+      {
+        "seed": 20001,
+        "reward": -24.239902826423542,
+        "damage": 0.2668067226890756,
+        "water": 8.0,
+        "success": true,
+        "invalid_actions": 33,
+        "ticks": 167
+      },
+      {
+        "seed": 20002,
+        "reward": -27.183072549635085,
+        "damage": 0.28851540616246496,
+        "water": 48.0,
+        "success": true,
+        "invalid_actions": 41,
+        "ticks": 245
+      },
+      {
+        "seed": 20003,
+        "reward": -52.18801274817543,
+        "damage": 0.5175070028011205,
+        "water": 16.0,
+        "success": false,
+        "invalid_actions": 45,
+        "ticks": 300
+      }
+    ]
+  },
+  {
+    "decisions": 10000,
+    "mean_reward": -35.01357307477679,
+    "episodes": [
+      {
+        "seed": 20000,
+        "reward": -38.10527856650472,
+        "damage": 0.39845938375350143,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 10,
+        "ticks": 247
+      },
+      {
+        "seed": 20001,
+        "reward": -23.693502826423536,
+        "damage": 0.2668067226890756,
+        "water": 0.0,
+        "success": true,
+        "invalid_actions": 6,
+        "ticks": 167
+      },
+      {
+        "seed": 20002,
+        "reward": -26.795046067215953,
+        "damage": 0.2913165266106443,
+        "water": 40.0,
+        "success": true,
+        "invalid_actions": 6,
+        "ticks": 245
+      },
+      {
+        "seed": 20003,
+        "reward": -51.46046483896293,
+        "damage": 0.5175070028011205,
+        "water": 184.0,
+        "success": false,
+        "invalid_actions": 8,
+        "ticks": 300
+      }
+    ]
+  },
+  {
+    "decisions": 12000,
+    "mean_reward": -35.46004406001414,
+    "episodes": [
+      {
+        "seed": 20000,
+        "reward": -38.73825759489342,
+        "damage": 0.4005602240896359,
+        "water": 112.0,
+        "success": true,
+        "invalid_actions": 29,
+        "ticks": 247
+      },
+      {
+        "seed": 20001,
+        "reward": -24.09756820105971,
+        "damage": 0.2668067226890756,
+        "water": 96.0,
+        "success": true,
+        "invalid_actions": 25,
+        "ticks": 167
+      },
+      {
+        "seed": 20002,
+        "reward": -26.803770261209944,
+        "damage": 0.2857142857142857,
+        "water": 160.0,
+        "success": true,
+        "invalid_actions": 36,
+        "ticks": 245
+      },
+      {
+        "seed": 20003,
+        "reward": -52.200580182893475,
+        "damage": 0.5203081232492998,
+        "water": 112.0,
+        "success": false,
+        "invalid_actions": 30,
+        "ticks": 300
+      }
+    ]
+  }
+]

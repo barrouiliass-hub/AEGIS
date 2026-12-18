@@ -1,0 +1,32 @@
+{
+  "traditional": {
+    "ticks": 900,
+    "seconds": 2.037529700086452,
+    "ticks_per_second": 441.71135270411673,
+    "startup_seconds": 0.002877000020816922,
+    "prediction_p50_ms": null,
+    "uncached_prediction_batches": 0,
+    "prepared_policy_p50_ms": null,
+    "rss_mib": 262.21875
+  },
+  "standard_v3": {
+    "ticks": 900,
+    "seconds": 4.947014200035483,
+    "ticks_per_second": 181.92791926765537,
+    "startup_seconds": 2.908557500108145,
+    "prediction_p50_ms": null,
+    "uncached_prediction_batches": 0,
+    "prepared_policy_p50_ms": 11.506600072607398,
+    "rss_mib": 326.421875
+  },
+  "predictive_v3": {
+    "ticks": 900,
+    "seconds": 6.358348499983549,
+    "ticks_per_second": 141.54618923488206,
+    "startup_seconds": 0.030413499916903675,
+    "prediction_p50_ms": 4.578299995046109,
+    "uncached_prediction_batches": 20,
+    "prepared_policy_p50_ms": 14.304800075478852,
+    "rss_mib": 370.23046875
+  }
+}

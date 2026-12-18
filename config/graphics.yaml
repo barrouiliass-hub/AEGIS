@@ -1,0 +1,5 @@
+{
+  "low": {"trees_per_cell": 1, "effects": 48, "smoke": false},
+  "medium": {"trees_per_cell": 2, "effects": 96, "smoke": true},
+  "high": {"trees_per_cell": 3, "effects": 160, "smoke": true}
+}

@@ -1,0 +1,30 @@
+{
+  "clone_v4": {
+    "file": "seed-71/clone.zip",
+    "seed": 71,
+    "kind": "behavior clone",
+    "updates": 0,
+    "sha256": "0663430badd1572455e10ae493e70aee60d673f26e7689ba8c0c7e537dba5ec0",
+    "action_schema": "aegis-fleet-candidate-v2-5",
+    "observation_schema": "aegis-fleet-observation-v1-64",
+    "forecast_sha256": {
+      "5": "1153188d81c51647a24a73683542a7ecadcf6e25c007a167bb996bbda8ad5d5e",
+      "15": "dd5b6ea994e0266350472dc006dc1959a82f218ba189a68c12b6fa5c5f83f241",
+      "30": "31a636ec9eb791a8956b3d7c04b82e39047be2172a2f2cf782af0c6ab4d1319f"
+    }
+  },
+  "hybrid_v4": {
+    "file": "seed-71/ppo-512.zip",
+    "seed": 71,
+    "kind": "expert-initialized Maskable PPO",
+    "updates": 512,
+    "sha256": "d1cead9a5d2f0ab7b7a1731fbf7a62b42f93f49ef54f8ce9eb465661f8d6b65b",
+    "action_schema": "aegis-fleet-candidate-v2-5",
+    "observation_schema": "aegis-fleet-observation-v1-64",
+    "forecast_sha256": {
+      "5": "1153188d81c51647a24a73683542a7ecadcf6e25c007a167bb996bbda8ad5d5e",
+      "15": "dd5b6ea994e0266350472dc006dc1959a82f218ba189a68c12b6fa5c5f83f241",
+      "30": "31a636ec9eb791a8956b3d7c04b82e39047be2172a2f2cf782af0c6ab4d1319f"
+    }
+  }
+}

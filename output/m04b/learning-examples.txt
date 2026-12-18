@@ -1,0 +1,38 @@
+01_wildfire.py
+Neighbor survival factors [0.8, 0.7]; combined ignition risk 0.44
+Draw 0.25 ignites: True
+Draw 0.52 ignites: False
+02_logistic.py
+ 5 ticks: standardized (1.0, -1.0), z=-0.95, p=0.279
+15 ticks: standardized (1.0, -1.0), z=+0.25, p=0.562
+03_astar.py
+expand (1, 0) g 0 f 4
+expand (1, 1) g 1 f 4
+expand (0, 0) g 1 f 6
+expand (2, 0) g 1 f 6
+expand (0, 1) g 2 f 6
+expand (2, 1) g 2 f 6
+expand (0, 2) g 3 f 6
+expand (2, 2) g 3 f 6
+expand (0, 3) g 4 f 6
+expand (2, 3) g 4 f 6
+expand (0, 4) g 5 f 6
+expand (1, 3) g 5 f 6
+expand (2, 4) g 5 f 6
+expand (1, 4) g 6 f 6
+route [(1, 0), (1, 1), (0, 1), (0, 2), (0, 3), (0, 4), (1, 4)]
+04_allocation.py
+Unit-to-target index assignment (0, 1) total 11
+Unit-to-target index assignment (1, 0) total 15
+Optimal total is 15, compared with 11 from dispatching unit 0 greedily.
+05_rollouts.py
+suppress, sample 2, new damage 2, objective 2.236
+suppress, sample 3, new damage 2, objective 2.236
+suppress: mean 2.236, SD 0.000
+wait, sample 2, new damage 2, objective 2.228
+wait, sample 3, new damage 4, objective 4.228
+wait: mean 3.228, SD 1.000
+06_masked_learning.py
+Feasible probabilities [0.269, 0.0, 0.731]
+Clone loss 0.313
+PPO surrogate 2.4 from candidate terms 3.0 2.4

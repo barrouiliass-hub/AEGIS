@@ -1,0 +1,33 @@
+{
+  "config": {
+    "size": 40,
+    "seed": 64,
+    "mode": "predictive_v3",
+    "wind_direction": 35.0,
+    "wind_speed": 2.0,
+    "moisture": 0.14,
+    "spread_rate": 0.16,
+    "fuel_consumption": 0.035,
+    "record_limit": 300,
+    "preset": "multiple"
+  },
+  "metrics": {
+    "step": 24,
+    "burning": 135,
+    "burned": 12,
+    "affected": 147,
+    "undamaged_percent": 89.71,
+    "water_used": 8.0,
+    "distance_traveled": 30,
+    "preventive_wetting": 1,
+    "extinguished": 0,
+    "suppression_actions": 0
+  },
+  "steps": 24,
+  "elapsed_seconds": 0.8258940000087023,
+  "steps_per_second": 29.059419247200147,
+  "startup_seconds": 11.077671500039287,
+  "recording_bytes": 1501653,
+  "graphics_imported": false,
+  "rss_mb": 371.92578125
+}

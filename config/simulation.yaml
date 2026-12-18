@@ -1,0 +1,11 @@
+{
+  "size": 40,
+  "seed": 42,
+  "mode": "traditional",
+  "wind_direction": 35.0,
+  "wind_speed": 2.0,
+  "moisture": 0.22,
+  "spread_rate": 0.16,
+  "fuel_consumption": 0.035,
+  "record_limit": 300
+}

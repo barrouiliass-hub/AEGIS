@@ -1,0 +1,9 @@
+{"decisions": 512, "ticks": 2042, "seconds": 7.219569700071588, "diagnostics": {}}
+{"decisions": 1024, "ticks": 4076, "seconds": 14.967328700004146, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 127.0, "train/loss": 0.07253940403461456}}
+{"decisions": 1536, "ticks": 6114, "seconds": 23.00247569999192, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 255.0, "train/loss": 0.15519146621227264}}
+{"decisions": 2048, "ticks": 8154, "seconds": 30.25974300003145, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 383.0, "train/loss": 0.14492900669574738}}
+{"decisions": 2560, "ticks": 10191, "seconds": 45.47422730003018, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 511.0, "train/loss": 0.2132713496685028}}
+{"decisions": 3072, "ticks": 12221, "seconds": 53.18943550006952, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 639.0, "train/loss": 0.08086896687746048}}
+{"decisions": 3584, "ticks": 14254, "seconds": 60.38625940005295, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 767.0, "train/loss": 0.11584384739398956}}
+{"decisions": 4096, "ticks": 16288, "seconds": 68.11364290001802, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 895.0, "train/loss": 0.06455417722463608}}
+{"decisions": 4608, "ticks": 18329, "seconds": 84.86641900008544, "diagnostics": {"train/learning_rate": 0.0005, "train/n_updates": 1023.0, "train/loss": 0.12507639825344086}}

@@ -1,0 +1,22 @@
+{
+  "clone_v4": {
+    "choices": {
+      "0": 758
+    },
+    "fallbacks": 0,
+    "matched_prior_outcomes": 24
+  },
+  "hybrid_v4": {
+    "choices": {
+      "0": 758
+    },
+    "fallbacks": 0,
+    "matched_prior_outcomes": 24
+  },
+  "71": {
+    "actor_weight_l2_change": 0.027779120951890945
+  },
+  "137": {
+    "actor_weight_l2_change": 0.020616894587874413
+  }
+}
